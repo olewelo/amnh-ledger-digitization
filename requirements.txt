@@ -1,0 +1,8 @@
+# AMNH Ledger Digitization - Table Detection Pipeline
+# Dependencies for automated table detection and cell extraction
+
+# Core computer vision and image processing
+opencv-python>=4.5.0
+
+# Numerical computations and array operations
+numpy>=1.21.0

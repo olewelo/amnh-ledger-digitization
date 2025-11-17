@@ -1,0 +1,44 @@
+[
+  {
+    "filename": "p0006_79951.jpg",
+    "success": true,
+    "error_message": null,
+    "processing_time": 0.29370880126953125,
+    "split_x": 1323,
+    "left_skew": 0.0,
+    "right_skew": 0.0,
+    "left_grid_size": [
+      26,
+      5
+    ],
+    "right_grid_size": [
+      26,
+      7
+    ],
+    "left_cells_count": 130,
+    "right_cells_count": 182,
+    "left_used_fallback": false,
+    "right_used_fallback": false
+  },
+  {
+    "filename": "p0003_79876.jpg",
+    "success": true,
+    "error_message": null,
+    "processing_time": 0.27443885803222656,
+    "split_x": 1329,
+    "left_skew": 0.0,
+    "right_skew": 0.0,
+    "left_grid_size": [
+      26,
+      5
+    ],
+    "right_grid_size": [
+      26,
+      7
+    ],
+    "left_cells_count": 130,
+    "right_cells_count": 182,
+    "left_used_fallback": false,
+    "right_used_fallback": false
+  }
+]
