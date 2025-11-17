@@ -44,8 +44,6 @@ result = detector.process_single_page(
     save_debug_overlays=True)
 
 # OR: Process batch of images
-
-# Process batch of images
 results = detector.process_batch(
     input_dir=Path("input_images/"),
     output_dir=Path("output/"),
